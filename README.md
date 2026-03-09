@@ -1,0 +1,1 @@
+# gcp-cloudrun-translate-app-main.py-requirements.txt-Procfile-README.md-.gitignore
